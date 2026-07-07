@@ -18,5 +18,6 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: chars() 기준으로 뒤집어서 출력해라.
+    println!("{}",input.trim().chars().rev().collect::<String>()); 
 }
 

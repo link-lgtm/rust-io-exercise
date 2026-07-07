@@ -22,5 +22,9 @@ fn main() {
 
     let mut result = String::new();
 
+    if let Some(x) = input.trim().chars().next() {
+        result.push(x); 
+    }
+    println!("result : {}",result); 
     // TODO: 첫 글자가 있으면 result.push(c)로 추가하고 출력해라.
 }

@@ -21,5 +21,9 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: split(',') 후 각 item.trim()을 출력해라.
+
+    for x in input.split(',') {
+        println!("{}",x.trim()); 
+    }
 }
 

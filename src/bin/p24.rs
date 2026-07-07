@@ -24,4 +24,11 @@ fn main() {
 
     // TODO: read_line을 3번 반복해서 각 줄의 trim 결과를 result에 push_str해라.
     // TODO: 마지막에 result를 출력해라.
+
+    for i in 0..3 {
+        let mut new_line = String::new(); 
+        io::stdin().read_line(&mut new_line).expect("Read Line Failed"); 
+        result.push_str(&new_line.trim()); 
+    }
+    println!("{}",result); 
 }

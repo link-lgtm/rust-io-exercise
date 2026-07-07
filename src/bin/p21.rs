@@ -18,5 +18,9 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: contains("rust") 결과에 따라 YES 또는 NO를 출력해라.
+    match input.contains("rust") { 
+        true => {println!("YES");}, 
+        false => {println!("NO");},
+    }
 }
 

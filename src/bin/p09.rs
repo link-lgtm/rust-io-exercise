@@ -19,5 +19,8 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: 공백 기준으로 토큰 2개를 꺼내서 정수로 바꾸고 더해라.
-}
+    let number_vec : Vec<i32> = input.split_whitespace().map(|s| s.parse::<i32>().expect("only number")).collect(); 
+    assert!(number_vec.len()==2,"len must be two"); 
+    println!("{} + {} = {}", number_vec[0], number_vec[1], number_vec[0]+number_vec[1]); 
+}   
 

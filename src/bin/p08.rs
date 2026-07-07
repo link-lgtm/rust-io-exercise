@@ -17,7 +17,11 @@ use std::io;
 fn main() {
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("failed to read line");
-
+    
+    match input.trim().parse::<i32>() {
+        Ok(v) => {println!("{} is valid number.",v);},
+        _ => {println!("INVALID NUBMER");}
+    }
     // TODO: input.trim().parse::<i32>() 결과를 match로 처리해라.
 }
 

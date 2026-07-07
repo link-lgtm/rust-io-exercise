@@ -16,10 +16,15 @@ use std::io;
 
 // TODO: fn print_len(s: &str)를 만들고 s의 길이를 출력해라.
 
+fn print_len(s: &str) {
+    println!("{}",s.len()); 
+}
+
 fn main() {
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("failed to read line");
 
+    print_len(&input.trim()); 
     // TODO: 줄바꿈을 제거한 뒤 print_len에 &str로 넘겨라.
 }
 

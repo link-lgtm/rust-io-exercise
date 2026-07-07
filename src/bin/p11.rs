@@ -20,5 +20,12 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: 토큰을 하나씩 파싱하면서 실패하면 INVALID를 출력해라.
+    let sum = input.split_whitespace()
+    .map(|s| s.parse::<i32>())
+    .collect::<Result<Vec<i32>, _>>();
+    match sum {
+        Ok(s) => {println!("{}",s.iter().sum::<i32>());}, 
+        _ => {println!("INVALID");},
+    }
 }
 

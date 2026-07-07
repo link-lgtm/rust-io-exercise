@@ -20,5 +20,6 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: split(',')로 나누고 각 항목을 한 줄씩 출력해라.
+    input.trim().split(',').for_each(|s| println!("{s}")); 
 }
 

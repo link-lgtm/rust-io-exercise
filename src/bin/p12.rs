@@ -23,5 +23,6 @@ fn main() {
 
     let s = input.trim();
 
+    println!("s bytes : {} char len : {}",s.len(),s.chars().count()); 
     // TODO: s의 byte 길이와 char 개수를 각각 출력해라.
 }

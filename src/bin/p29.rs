@@ -26,12 +26,16 @@ fn read_direction() -> Option<char> {
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("failed to read line");
 
-    // TODO: 첫 글자를 대문자로 바꾼 뒤 W/A/S/D면 Some(c), 아니면 None을 반환해라.
-    None
+    let c = input.trim().chars().next()?.to_ascii_uppercase(); 
+    match c {
+        'W' | 'A' | 'S' | 'D' => {Some(c)},
+        _ => {None},
+    }
 }
 
 fn main() {
-    let direction = read_direction();
-
-    // TODO: direction을 Debug 포맷으로 출력해라.
+    loop {
+        let direction = read_direction();
+        println!("{:?}", direction); 
+    }
 }

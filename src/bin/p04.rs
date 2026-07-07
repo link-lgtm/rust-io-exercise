@@ -24,7 +24,8 @@ fn main() {
     if trimmed.is_empty() {
         println!("EMPTY"); 
     } else { 
-        
+        let first_letter = trimmed.chars().next().unwrap(); 
+        println!("{}", first_letter); 
     }
 }
 

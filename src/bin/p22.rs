@@ -18,5 +18,11 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: starts_with("http://") 또는 starts_with("https://")를 검사해라.
+
+    let mut url = match input.starts_with("http://") || input.starts_with("https://") {
+        true => {"URL"},
+        false => {"Not URL"}, 
+    }; 
+    println!("{}",url); 
 }
 

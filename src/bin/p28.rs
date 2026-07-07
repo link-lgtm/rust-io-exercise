@@ -21,5 +21,8 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: Vec<i32>로 collect한 뒤 Debug 포맷으로 출력해라.
+
+    let vn : Vec<i32> = input.trim().split_whitespace().map(|x| x.parse::<i32>().expect("not a integer")).collect(); 
+    println!("{:?}",vn); 
 }
 

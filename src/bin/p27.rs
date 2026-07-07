@@ -13,11 +13,17 @@ use std::io;
 
 // TODO: fn consume(s: String)를 만들고 s를 출력해라.
 
+fn consume(s: String) {
+    let x = 1; 
+}
+
 fn main() {
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: input을 consume(input)으로 넘겨라.
+    consume(input.clone()); 
     // TODO: 그 다음 println!("{input}")을 시도해서 컴파일 에러를 확인해라.
+    println!("{}",input.trim()); 
 }
 

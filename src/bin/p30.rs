@@ -33,7 +33,18 @@ use std::io;
 fn main() {
     let mut input = String::new();
     io::stdin().read_line(&mut input).expect("failed to read line");
-
+    
+    let x = input.split_whitespace().collect::<Vec<_>>().as_slice(); 
     // TODO: split_whitespace로 토큰을 만들고 명령어 패턴을 match해라.
+    let com = match x {
+        ["move", "w"] => {"MOVE UP"}, 
+        ["move", "a"] => {"MOVE LEFT"}, 
+        ["move", "s"] => {"MOVE DOWN"}, 
+        ["move", "d"] => {"MOVE RIGHT"}, 
+        ["quit"] => {"QUIT"}, 
+        _ => {"INVALID"}, 
+    }; 
+    println!("com : {com}"); 
+
 }
 

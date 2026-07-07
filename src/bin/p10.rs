@@ -20,5 +20,9 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: split_whitespace, parse, sum을 조합해라.
+    let v = input.split_whitespace()
+    .map(|s| s.parse::<i32>().unwrap()).sum::<i32>(); 
+
+    println!("Sum is {}",v); 
 }
 

@@ -16,7 +16,9 @@ use std::io;
 
 fn main() {
     let mut input = String::new();
-    io::stdin().read_line(&mut input).expect("failed to read line");
+    io::stdin().read_line(&mut input).expect("any line"); 
+    let c = input.trim().parse::<i32>().expect("can't parse"); 
+    println!("{}",c+1); 
 
     // TODO: 정수로 파싱하고 1을 더해서 출력해라.
 }

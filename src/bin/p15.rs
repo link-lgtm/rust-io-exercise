@@ -17,5 +17,9 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: p14처럼 byte를 출력하고, char 개수와 비교해봐라.
+    for c in input.trim().bytes() {
+        print!("{c} "); 
+    }
+    println!("{} {}",input.trim().bytes().collect::<Vec<u8>>().len(), input.trim().chars().count()); 
 }
 

@@ -19,5 +19,8 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: input.trim().bytes()를 순회해서 byte 값을 출력해라.
+    for mut c in input.trim().bytes() {
+        println!("{}", c); 
+    }
 }
 

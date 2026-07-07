@@ -19,5 +19,7 @@ fn main() {
     io::stdin().read_line(&mut input).expect("failed to read line");
 
     // TODO: Vec<char>로 collect하고 reverse한 뒤 다시 출력해라.
+    let mut vc : String = input.trim().chars().rev().collect();
+    println!("{}",vc); 
 }
 
